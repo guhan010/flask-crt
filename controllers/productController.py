@@ -23,6 +23,15 @@ def add_product():
 
 
 def get_products():
+    """
+    Fetch all SkillKart products
+    ---
+    tags:
+      - Products
+    responses:
+      200:
+        description: A successful list of products
+    """
     all_products = []
 
     for product in products.find():

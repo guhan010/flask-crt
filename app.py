@@ -3,7 +3,6 @@ from routes.authRoutes import auth_bp
 from routes.productRoutes import product_bp
 from routes.paymentRoutes import payment_bp
 from routes.orderRoutes import order_bp
-
 app = Flask(__name__)
 
 app.register_blueprint(auth_bp)
@@ -29,4 +28,5 @@ def map_page():
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # host='0.0.0.0' allows external connections to reach the container
+    app.run(debug=True, host='0.0.0.0', port=5000)
